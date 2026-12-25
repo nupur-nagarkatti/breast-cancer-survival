@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+data/_sim_tmp/
+.DS_Store

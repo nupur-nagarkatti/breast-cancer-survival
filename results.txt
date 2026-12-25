@@ -1,0 +1,25 @@
+GBSG2: 686 patients, 299 recurrences, 387 censored (56%)
+
+Median recurrence-free survival (days):
+  drop censored patients     :     646   (biased low)
+  treat censoring as event   :    1084   (biased low)
+  Kaplan-Meier (correct)     :    1807
+
+Held-out performance (20 random 70/30 splits):
+  C-index: chance of ranking two patients' risk correctly (0.5 = coin flip)
+  IBS: integrated Brier score of predicted survival curves (lower is better)
+
+  Cox proportional hazards   C-index 0.661 ± 0.021   IBS 0.184 ± 0.009
+  Random survival forest     C-index 0.686 ± 0.015   IBS 0.179 ± 0.009
+
+Cox hazard ratios (>1 = higher recurrence risk):
+  grade_III   2.160  
+  grade_II    1.873  
+  menostat    1.294  
+  pnodes      1.050  per positive lymph node
+  tsize       1.008  per mm tumour size
+  estrec      1.000  per fmol estrogen receptor
+  progrec     0.998  per fmol progesterone receptor
+  age         0.991  per year of age
+  horTh       0.708  
+
