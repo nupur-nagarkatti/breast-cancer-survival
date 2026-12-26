@@ -34,7 +34,7 @@ The naive methods understate median recurrence-free survival by **40–64%**. A 
 - **C-index:** among pairs of patients whose order of recurrence is known, how often the model ranks the higher-risk patient first. 0.5 is a coin flip.
 - **Integrated Brier score:** squared error of the predicted survival curves over time, adjusted for censoring.
 
-The forest is modestly better. Its advantage comes from capturing non-linear effects, such as risk rising steeply with lymph node count, which a linear Cox model can't represent.
+The forest is modestly better. A likely reason is that trees can capture non-linear effects and interactions that a Cox model with linear terms can't represent without extra terms.
 
 ### 3. What drives risk
 
